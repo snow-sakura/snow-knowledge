@@ -1,0 +1,23 @@
+cd /Users/snow/snow-sakura/snow-python
+
+# 备份当前代码
+cp -r . ../snow-python-backup
+
+# 删除 .git 目录（这会清除所有历史）
+rm -rf .git
+
+# 重新初始化 Git
+git init
+git branch -M main
+
+# 添加远程仓库
+git remote add origin git@github.com:snow-sakura/snow-python.git
+
+# 添加所有文件（.gitignore 会自动排除不必要的文件）
+git add .
+
+# 首次提交
+git commit -m "初始提交：清理后的项目结构"
+
+# 强制推送到远程（覆盖远程历史）
+git push --force --set-upstream origin main

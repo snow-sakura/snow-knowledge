@@ -1,0 +1,25 @@
+2026-04-29 17:59:37 - test_framework - INFO - 日志系统初始化完成，日志文件: logs\test_run_20260429_175937.log
+2026-04-29 17:59:37 - test_framework - INFO - 开始分析错误日志...
+2026-04-29 17:59:37 - test_framework - INFO - 错误分析完成: timeout
+2026-04-29 17:59:37 - test_framework - INFO - ==================================================
+2026-04-29 17:59:37 - test_framework - INFO - 错误分析结果:
+2026-04-29 17:59:37 - test_framework - INFO - 错误类型: timeout
+2026-04-29 17:59:37 - test_framework - INFO - 可能原因: ['元素加载时间过长', '网络连接问题', '页面未完全加载', '元素被动态生成']
+2026-04-29 17:59:37 - test_framework - INFO - 解决方案: ['增加等待时间', '使用显式等待代替固定等待', '检查网络连接', '确认元素在DOM中存在']
+2026-04-29 17:59:37 - test_framework - INFO - ==================================================
+2026-04-29 17:59:37 - test_framework - INFO - 修复代码:
+2026-04-29 17:59:37 - test_framework - INFO - 
+# 解决方案1: 使用显式等待
+page.wait_for_selector("#submit-btn", timeout=10000)
+page.click("#submit-btn")
+
+# 解决方案2: 使用更稳定的定位器
+page.get_by_role("button", name="提交").click()
+
+# 解决方案3: 增加超时时间
+page.click("#submit-btn", timeout=30000)
+
+2026-04-29 17:59:37 - test_framework - INFO - ==================================================
+2026-04-29 17:59:37 - test_framework - INFO - 详细说明:
+2026-04-29 17:59:37 - test_framework - INFO - 超时错误通常是因为元素未在预期时间内出现。建议使用显式等待或更稳定的定位器。
+2026-04-29 17:59:37 - test_framework - INFO - ==================================================

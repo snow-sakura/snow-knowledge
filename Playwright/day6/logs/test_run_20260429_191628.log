@@ -1,0 +1,142 @@
+2026-04-29 19:16:28 - test_framework - INFO - 日志系统初始化完成，日志文件: logs\test_run_20260429_191628.log
+2026-04-29 19:16:28 - test_framework - INFO - 日志系统初始化完成，日志文件: logs\test_run_20260429_191628.log
+2026-04-29 19:16:29 - test_framework - INFO - ============================================================
+2026-04-29 19:16:29 - test_framework - INFO - 测试会话开始
+2026-04-29 19:16:29 - test_framework - INFO - ============================================================
+2026-04-29 19:16:32 - test_framework - INFO - ============================================================
+2026-04-29 19:16:32 - test_framework - INFO - 开始执行AI生成的端到端测试
+2026-04-29 19:16:32 - test_framework - INFO - ============================================================
+2026-04-29 19:16:32 - test_framework - INFO - 初始化页面对象: LoginPage
+2026-04-29 19:16:32 - test_framework - INFO - 初始化页面对象: InventoryPage
+2026-04-29 19:16:32 - test_framework - INFO - 初始化页面对象: CartPage
+2026-04-29 19:16:32 - test_framework - INFO - 初始化页面对象: CheckoutPage
+2026-04-29 19:16:32 - test_framework - INFO - 初始化页面对象: CheckoutSummaryPage
+2026-04-29 19:16:32 - test_framework - INFO - 跳转到登录页面
+2026-04-29 19:16:32 - test_framework - INFO - 导航到页面: https://www.saucedemo.com
+2026-04-29 19:16:34 - test_framework - INFO - 浏览器控制台: [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+2026-04-29 19:16:35 - test_framework - INFO - 页面加载完成: https://www.saucedemo.com/
+2026-04-29 19:16:35 - test_framework - INFO - 步骤1: 打开电商网站并验证标题
+2026-04-29 19:16:35 - test_framework - INFO - ✅ 页面标题验证通过
+2026-04-29 19:16:35 - test_framework - INFO - 执行登录操作 - 用户名: standard_user
+2026-04-29 19:16:35 - test_framework - INFO - 输入文本到 #user-name (用户名输入框): standard_user
+2026-04-29 19:16:35 - test_framework - INFO - 输入文本到 #password (密码输入框): ***
+2026-04-29 19:16:35 - test_framework - INFO - 点击元素 #login-button (登录按钮)
+2026-04-29 19:16:35 - test_framework - INFO - 登录操作完成
+2026-04-29 19:16:35 - test_framework - INFO - 步骤2: 使用 standard_user / secret_sauce 登录
+2026-04-29 19:16:35 - test_framework - INFO - 验证登录成功
+2026-04-29 19:16:35 - test_framework - INFO - 登录成功验证通过
+2026-04-29 19:16:35 - test_framework - INFO - ✅ 登录成功验证通过
+2026-04-29 19:16:35 - test_framework - INFO - 获取商品价格: Sauce Labs Backpack
+2026-04-29 19:16:35 - test_framework - INFO - 商品 Sauce Labs Backpack 价格: $29.99
+2026-04-29 19:16:35 - test_framework - INFO - 步骤3: 获取商品价格 - Sauce Labs Backpack: $29.99
+2026-04-29 19:16:35 - test_framework - INFO - 添加商品到购物车: Sauce Labs Backpack
+2026-04-29 19:16:35 - test_framework - INFO - 商品 Sauce Labs Backpack 已添加到购物车
+2026-04-29 19:16:35 - test_framework - INFO - 步骤4: 把第一个商品(Sauce Labs Backpack)加入购物车
+2026-04-29 19:16:35 - test_framework - INFO - 验证购物车商品数量: 1
+2026-04-29 19:16:35 - test_framework - INFO - 购物车数量验证通过
+2026-04-29 19:16:35 - test_framework - INFO - ✅ 购物车角标数量验证通过
+2026-04-29 19:16:35 - test_framework - INFO - 进入购物车页面
+2026-04-29 19:16:35 - test_framework - INFO - 点击元素 .shopping_cart_link (购物车链接)
+2026-04-29 19:16:35 - test_framework - INFO - 步骤5: 进入购物车页面
+2026-04-29 19:16:35 - test_framework - INFO - 验证购物车页面URL: https://www.saucedemo.com/cart.html
+2026-04-29 19:16:35 - test_framework - INFO - 购物车页面URL验证通过
+2026-04-29 19:16:35 - test_framework - INFO - ✅ 购物车页面URL验证通过
+2026-04-29 19:16:35 - test_framework - INFO - 点击结算按钮
+2026-04-29 19:16:35 - test_framework - INFO - 点击元素 #checkout (结算按钮)
+2026-04-29 19:16:35 - test_framework - INFO - 步骤6: 点击结算按钮
+2026-04-29 19:16:35 - test_framework - INFO - 验证结算页面URL: https://www.saucedemo.com/checkout-step-one.html
+2026-04-29 19:16:35 - test_framework - INFO - 结算页面URL验证通过
+2026-04-29 19:16:35 - test_framework - INFO - ✅ 结算页面URL验证通过
+2026-04-29 19:16:35 - test_framework - INFO - 填写结算表单 - 姓名: John Doe, 邮编: 12345
+2026-04-29 19:16:35 - test_framework - INFO - 输入文本到 #first-name (名字): John
+2026-04-29 19:16:35 - test_framework - INFO - 输入文本到 #last-name (姓氏): Doe
+2026-04-29 19:16:35 - test_framework - INFO - 输入文本到 #postal-code (邮编): 12345
+2026-04-29 19:16:35 - test_framework - INFO - 步骤7: 填写表单 - FirstName=John, LastName=Doe, Zip=12345
+2026-04-29 19:16:35 - test_framework - INFO - 继续结算
+2026-04-29 19:16:35 - test_framework - INFO - 点击元素 #continue (继续按钮)
+2026-04-29 19:16:35 - test_framework - INFO - 点击 Continue 按钮
+2026-04-29 19:16:35 - test_framework - INFO - 验证结算确认页面URL: https://www.saucedemo.com/checkout-step-two.html
+2026-04-29 19:16:35 - test_framework - INFO - 结算确认页面URL验证通过
+2026-04-29 19:16:35 - test_framework - INFO - 步骤8: 进入结算确认页面
+2026-04-29 19:16:35 - test_framework - INFO - 步骤9: 验证总价 - 商品价格: $29.99, 运费: $0.9, 预期总价: $30.889999999999997
+2026-04-29 19:16:35 - test_framework - INFO - 总价: $32.39
+2026-04-29 19:16:35 - test_framework - INFO - 验证总价 - 预期: $30.889999999999997, 实际: $32.39
+2026-04-29 19:16:36 - test_framework - ERROR - ❌ 测试失败: tests/test_ai_generated.py::test_e2e_purchase
+2026-04-29 19:16:36 - test_framework - ERROR - 错误信息: 总价不匹配: 预期 $30.889999999999997, 实际 $32.39
+2026-04-29 19:16:36 - test_framework - ERROR - 错误类型: AssertionError
+2026-04-29 19:16:40 - test_framework - INFO - 开始执行AI生成的登录测试
+2026-04-29 19:16:40 - test_framework - INFO - 初始化页面对象: LoginPage
+2026-04-29 19:16:40 - test_framework - INFO - 跳转到登录页面
+2026-04-29 19:16:40 - test_framework - INFO - 导航到页面: https://www.saucedemo.com
+2026-04-29 19:16:41 - test_framework - INFO - 浏览器控制台: [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+2026-04-29 19:16:42 - test_framework - INFO - 页面加载完成: https://www.saucedemo.com/
+2026-04-29 19:16:42 - test_framework - INFO - 步骤1: URL跳转断言
+2026-04-29 19:16:42 - test_framework - INFO - ✅ URL断言通过
+2026-04-29 19:16:42 - test_framework - INFO - 步骤2: 页面标题断言
+2026-04-29 19:16:42 - test_framework - INFO - ✅ 标题断言通过
+2026-04-29 19:16:42 - test_framework - INFO - 步骤3: 登录操作
+2026-04-29 19:16:42 - test_framework - INFO - 执行登录操作 - 用户名: standard_user
+2026-04-29 19:16:42 - test_framework - INFO - 输入文本到 #user-name (用户名输入框): standard_user
+2026-04-29 19:16:42 - test_framework - INFO - 输入文本到 #password (密码输入框): ***
+2026-04-29 19:16:42 - test_framework - INFO - 点击元素 #login-button (登录按钮)
+2026-04-29 19:16:42 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 19:16:43 - test_framework - INFO - 登录操作完成
+2026-04-29 19:16:43 - test_framework - INFO - 步骤4: 登录后URL断言
+2026-04-29 19:16:43 - test_framework - INFO - ✅ 登录后URL断言通过
+2026-04-29 19:16:43 - test_framework - INFO - 步骤5: 页面元素可见性断言
+2026-04-29 19:16:43 - test_framework - INFO - 初始化页面对象: InventoryPage
+2026-04-29 19:16:43 - test_framework - INFO - ✅ 商品列表可见性断言通过
+2026-04-29 19:16:43 - test_framework - INFO - 步骤6: Cookie断言
+2026-04-29 19:16:43 - test_framework - INFO - 当前Cookies数量: 1
+2026-04-29 19:16:43 - test_framework - INFO - ✅ Cookie断言通过
+2026-04-29 19:16:43 - test_framework - INFO - AI生成的登录测试执行完成
+2026-04-29 19:16:43 - test_framework - INFO - ✅ 测试通过: tests/test_ai_generated.py::test_login_with_ai_assertions
+2026-04-29 19:16:49 - test_framework - INFO - 开始演示AI错误分析工具
+2026-04-29 19:16:49 - test_framework - INFO - 初始化页面对象: LoginPage
+2026-04-29 19:16:49 - test_framework - INFO - 跳转到登录页面
+2026-04-29 19:16:49 - test_framework - INFO - 导航到页面: https://www.saucedemo.com
+2026-04-29 19:16:51 - test_framework - INFO - 浏览器控制台: [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+2026-04-29 19:16:52 - test_framework - INFO - 页面加载完成: https://www.saucedemo.com/
+2026-04-29 19:16:52 - test_framework - INFO - 故意使用错误的定位器来触发错误
+2026-04-29 19:16:53 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 19:16:54 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 19:17:02 - test_framework - INFO - 浏览器控制台: Content is cached for offline use.
+2026-04-29 19:17:05 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 19:17:05 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 19:17:22 - test_framework - ERROR - 捕获到错误: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#wrong-button-id")
+
+2026-04-29 19:17:22 - test_framework - INFO - 使用AI错误分析工具分析错误
+2026-04-29 19:17:22 - test_framework - INFO - 开始分析错误日志...
+2026-04-29 19:17:22 - test_framework - INFO - 错误分析完成: timeout
+2026-04-29 19:17:22 - test_framework - INFO - ==================================================
+2026-04-29 19:17:22 - test_framework - INFO - 错误分析结果:
+2026-04-29 19:17:22 - test_framework - INFO - 错误类型: timeout
+2026-04-29 19:17:22 - test_framework - INFO - 可能原因: ['元素加载时间过长', '网络连接问题', '页面未完全加载', '元素被动态生成']
+2026-04-29 19:17:22 - test_framework - INFO - 解决方案: ['增加等待时间', '使用显式等待代替固定等待', '检查网络连接', '确认元素在DOM中存在']
+2026-04-29 19:17:22 - test_framework - INFO - ==================================================
+2026-04-29 19:17:22 - test_framework - INFO - 修复代码:
+2026-04-29 19:17:22 - test_framework - INFO - 
+# 解决方案1: 使用显式等待
+page.wait_for_selector("#submit-btn", timeout=10000)
+page.click("#submit-btn")
+
+# 解决方案2: 使用更稳定的定位器
+page.get_by_role("button", name="提交").click()
+
+# 解决方案3: 增加超时时间
+page.click("#submit-btn", timeout=30000)
+
+2026-04-29 19:17:22 - test_framework - INFO - ==================================================
+2026-04-29 19:17:22 - test_framework - INFO - 详细说明:
+2026-04-29 19:17:22 - test_framework - INFO - 超时错误通常是因为元素未在预期时间内出现。建议使用显式等待或更稳定的定位器。
+2026-04-29 19:17:22 - test_framework - INFO - ==================================================
+2026-04-29 19:17:22 - test_framework - INFO - 错误类型: timeout
+2026-04-29 19:17:22 - test_framework - INFO - 可能原因: ['元素加载时间过长', '网络连接问题', '页面未完全加载', '元素被动态生成']
+2026-04-29 19:17:22 - test_framework - INFO - 解决方案: ['增加等待时间', '使用显式等待代替固定等待', '检查网络连接', '确认元素在DOM中存在']
+2026-04-29 19:17:22 - test_framework - INFO - AI错误分析演示完成
+2026-04-29 19:17:22 - test_framework - INFO - ✅ 测试通过: tests/test_ai_generated.py::test_error_handling_with_ai
+2026-04-29 19:17:23 - test_framework - INFO - ============================================================
+2026-04-29 19:17:23 - test_framework - INFO - 测试会话结束
+2026-04-29 19:17:23 - test_framework - INFO - ============================================================

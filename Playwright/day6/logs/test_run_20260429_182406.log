@@ -1,0 +1,25 @@
+2026-04-29 18:24:06 - test_framework - INFO - 日志系统初始化完成，日志文件: logs\test_run_20260429_182406.log
+2026-04-29 18:24:06 - test_framework - INFO - 日志系统初始化完成，日志文件: logs\test_run_20260429_182406.log
+2026-04-29 18:24:06 - test_framework - INFO - ============================================================
+2026-04-29 18:24:06 - test_framework - INFO - 测试会话开始
+2026-04-29 18:24:06 - test_framework - INFO - ============================================================
+2026-04-29 18:24:10 - test_framework - INFO - 开始执行AI生成的登录测试
+2026-04-29 18:24:10 - test_framework - INFO - 初始化页面对象: LoginPage
+2026-04-29 18:24:10 - test_framework - INFO - 跳转到登录页面
+2026-04-29 18:24:10 - test_framework - INFO - 导航到页面: https://www.saucedemo.com
+2026-04-29 18:24:13 - test_framework - INFO - 浏览器控制台: [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+2026-04-29 18:24:15 - test_framework - INFO - 页面加载完成: https://www.saucedemo.com/
+2026-04-29 18:24:15 - test_framework - INFO - 步骤1: URL跳转断言
+2026-04-29 18:24:15 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 18:24:16 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 18:24:20 - test_framework - ERROR - ❌ 测试失败: tests/test_ai_generated.py::test_login_with_ai_assertions
+2026-04-29 18:24:20 - test_framework - ERROR - 错误信息: Page URL expected to be 'https://www.saucedemo.com'
+Actual value: https://www.saucedemo.com/ 
+Call log:
+  - Expect "to_have_url" with timeout 5000ms
+    9 × unexpected value "https://www.saucedemo.com/"
+
+2026-04-29 18:24:20 - test_framework - ERROR - 错误类型: AssertionError
+2026-04-29 18:24:21 - test_framework - INFO - ============================================================
+2026-04-29 18:24:21 - test_framework - INFO - 测试会话结束
+2026-04-29 18:24:21 - test_framework - INFO - ============================================================

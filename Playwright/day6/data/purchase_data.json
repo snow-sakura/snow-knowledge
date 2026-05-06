@@ -1,0 +1,22 @@
+[
+  {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "item_name": "Sauce Labs Backpack",
+    "first_name": "John",
+    "last_name": "Doe",
+    "postal_code": "12345",
+    "expected_success": true,
+    "desc": "标准用户购买流程"
+  },
+  {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "item_name": "Sauce Labs Bike Light",
+    "first_name": "Jane",
+    "last_name": "Smith",
+    "postal_code": "67890",
+    "expected_success": true,
+    "desc": "购买不同商品"
+  }
+]

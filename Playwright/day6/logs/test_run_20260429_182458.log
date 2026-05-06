@@ -1,0 +1,37 @@
+2026-04-29 18:24:58 - test_framework - INFO - 日志系统初始化完成，日志文件: logs\test_run_20260429_182458.log
+2026-04-29 18:24:58 - test_framework - INFO - 日志系统初始化完成，日志文件: logs\test_run_20260429_182458.log
+2026-04-29 18:24:58 - test_framework - INFO - ============================================================
+2026-04-29 18:24:58 - test_framework - INFO - 测试会话开始
+2026-04-29 18:24:58 - test_framework - INFO - ============================================================
+2026-04-29 18:25:02 - test_framework - INFO - 开始执行AI生成的登录测试
+2026-04-29 18:25:02 - test_framework - INFO - 初始化页面对象: LoginPage
+2026-04-29 18:25:02 - test_framework - INFO - 跳转到登录页面
+2026-04-29 18:25:02 - test_framework - INFO - 导航到页面: https://www.saucedemo.com
+2026-04-29 18:25:12 - test_framework - INFO - 浏览器控制台: Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2
+2026-04-29 18:25:12 - test_framework - INFO - 浏览器控制台: Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYthqQBA.woff2
+2026-04-29 18:25:12 - test_framework - INFO - 浏览器控制台: Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/dmmono/v16/aFTR7PB1QTsUX8KYvumzEYOtbQ.woff2
+2026-04-29 18:25:12 - test_framework - INFO - 浏览器控制台: [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+2026-04-29 18:25:14 - test_framework - INFO - 页面加载完成: https://www.saucedemo.com/
+2026-04-29 18:25:14 - test_framework - INFO - 步骤1: URL跳转断言
+2026-04-29 18:25:14 - test_framework - INFO - ✅ URL断言通过
+2026-04-29 18:25:14 - test_framework - INFO - 步骤2: 页面标题断言
+2026-04-29 18:25:14 - test_framework - INFO - ✅ 标题断言通过
+2026-04-29 18:25:14 - test_framework - INFO - 步骤3: 登录操作
+2026-04-29 18:25:14 - test_framework - INFO - 执行登录操作 - 用户名: standard_user
+2026-04-29 18:25:14 - test_framework - INFO - 输入文本到 #user-name (用户名输入框): standard_user
+2026-04-29 18:25:14 - test_framework - INFO - 输入文本到 #password (密码输入框): secret_sauce
+2026-04-29 18:25:14 - test_framework - INFO - 点击元素 #login-button (登录按钮)
+2026-04-29 18:25:14 - test_framework - INFO - 登录操作完成
+2026-04-29 18:25:14 - test_framework - INFO - 步骤4: 登录后URL断言
+2026-04-29 18:25:14 - test_framework - INFO - ✅ 登录后URL断言通过
+2026-04-29 18:25:14 - test_framework - INFO - 步骤5: 页面元素可见性断言
+2026-04-29 18:25:14 - test_framework - INFO - 初始化页面对象: InventoryPage
+2026-04-29 18:25:14 - test_framework - INFO - ✅ 商品列表可见性断言通过
+2026-04-29 18:25:14 - test_framework - INFO - 步骤6: Cookie断言
+2026-04-29 18:25:14 - test_framework - INFO - 当前Cookies数量: 1
+2026-04-29 18:25:14 - test_framework - INFO - ✅ Cookie断言通过
+2026-04-29 18:25:14 - test_framework - INFO - AI生成的登录测试执行完成
+2026-04-29 18:25:14 - test_framework - INFO - ✅ 测试通过: tests/test_ai_generated.py::test_login_with_ai_assertions
+2026-04-29 18:25:16 - test_framework - INFO - ============================================================
+2026-04-29 18:25:16 - test_framework - INFO - 测试会话结束
+2026-04-29 18:25:16 - test_framework - INFO - ============================================================

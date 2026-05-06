@@ -1,0 +1,6 @@
+username,password,expected_success,desc
+standard_user,secret_sauce,true,正常用户登录
+locked_out_user,secret_sauce,false,被锁用户登录
+,secret_sauce,false,空用户名
+standard_user,,false,空密码
+wrong_user,wrong_pass,false,错误凭据

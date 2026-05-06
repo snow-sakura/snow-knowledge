@@ -1,0 +1,120 @@
+2026-04-29 19:13:02 - test_framework - INFO - 日志系统初始化完成，日志文件: logs\test_run_20260429_191302.log
+2026-04-29 19:13:02 - test_framework - INFO - 日志系统初始化完成，日志文件: logs\test_run_20260429_191302.log
+2026-04-29 19:13:02 - test_framework - INFO - ============================================================
+2026-04-29 19:13:02 - test_framework - INFO - 测试会话开始
+2026-04-29 19:13:02 - test_framework - INFO - ============================================================
+2026-04-29 19:13:12 - test_framework - INFO - ============================================================
+2026-04-29 19:13:12 - test_framework - INFO - 开始执行AI生成的端到端测试
+2026-04-29 19:13:12 - test_framework - INFO - ============================================================
+2026-04-29 19:13:12 - test_framework - INFO - 初始化页面对象: LoginPage
+2026-04-29 19:13:12 - test_framework - INFO - 初始化页面对象: InventoryPage
+2026-04-29 19:13:12 - test_framework - INFO - 初始化页面对象: CartPage
+2026-04-29 19:13:12 - test_framework - INFO - 初始化页面对象: CheckoutPage
+2026-04-29 19:13:12 - test_framework - INFO - 初始化页面对象: CheckoutSummaryPage
+2026-04-29 19:13:12 - test_framework - INFO - 跳转到登录页面
+2026-04-29 19:13:12 - test_framework - INFO - 导航到页面: https://www.saucedemo.com
+2026-04-29 19:13:17 - test_framework - INFO - 浏览器控制台: Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2
+2026-04-29 19:13:17 - test_framework - INFO - 浏览器控制台: Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYthqQBA.woff2
+2026-04-29 19:13:17 - test_framework - INFO - 浏览器控制台: Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/dmmono/v16/aFTR7PB1QTsUX8KYvumzEYOtbQ.woff2
+2026-04-29 19:13:17 - test_framework - INFO - 浏览器控制台: [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+2026-04-29 19:13:19 - test_framework - INFO - 页面加载完成: https://www.saucedemo.com/
+2026-04-29 19:13:19 - test_framework - INFO - 步骤1: 打开电商网站并验证标题
+2026-04-29 19:13:19 - test_framework - INFO - ✅ 页面标题验证通过
+2026-04-29 19:13:19 - test_framework - INFO - 执行登录操作 - 用户名: standard_user
+2026-04-29 19:13:19 - test_framework - INFO - 输入文本到 #user-name (用户名输入框): standard_user
+2026-04-29 19:13:19 - test_framework - INFO - 输入文本到 #password (密码输入框): ***
+2026-04-29 19:13:19 - test_framework - INFO - 点击元素 #login-button (登录按钮)
+2026-04-29 19:13:20 - test_framework - INFO - 登录操作完成
+2026-04-29 19:13:20 - test_framework - INFO - 步骤2: 使用 standard_user / secret_sauce 登录
+2026-04-29 19:13:20 - test_framework - INFO - 验证登录成功
+2026-04-29 19:13:21 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 19:13:22 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 19:13:24 - test_framework - INFO - 浏览器控制台: Access to fetch at 'https://submit.backtrace.io/UNIVERSE/TOKEN/json' from origin 'https://www.saucedemo.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+2026-04-29 19:13:24 - test_framework - INFO - 浏览器控制台: Failed to load resource: net::ERR_FAILED
+2026-04-29 19:13:25 - test_framework - ERROR - ❌ 测试失败: tests/test_ai_generated.py::test_e2e_purchase
+2026-04-29 19:13:25 - test_framework - ERROR - 错误信息: Page URL expected to be 'https://www.saucedemo.com/inventory.html'
+Actual value: https://www.saucedemo.com/ 
+Call log:
+  - Expect "to_have_url" with timeout 5000ms
+    9 × unexpected value "https://www.saucedemo.com/"
+
+2026-04-29 19:13:25 - test_framework - ERROR - 错误类型: AssertionError
+2026-04-29 19:13:31 - test_framework - INFO - 开始执行AI生成的登录测试
+2026-04-29 19:13:31 - test_framework - INFO - 初始化页面对象: LoginPage
+2026-04-29 19:13:31 - test_framework - INFO - 跳转到登录页面
+2026-04-29 19:13:31 - test_framework - INFO - 导航到页面: https://www.saucedemo.com
+2026-04-29 19:13:35 - test_framework - INFO - 浏览器控制台: [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+2026-04-29 19:13:37 - test_framework - INFO - 页面加载完成: https://www.saucedemo.com/
+2026-04-29 19:13:37 - test_framework - INFO - 步骤1: URL跳转断言
+2026-04-29 19:13:37 - test_framework - INFO - ✅ URL断言通过
+2026-04-29 19:13:37 - test_framework - INFO - 步骤2: 页面标题断言
+2026-04-29 19:13:37 - test_framework - INFO - ✅ 标题断言通过
+2026-04-29 19:13:37 - test_framework - INFO - 步骤3: 登录操作
+2026-04-29 19:13:37 - test_framework - INFO - 执行登录操作 - 用户名: standard_user
+2026-04-29 19:13:37 - test_framework - INFO - 输入文本到 #user-name (用户名输入框): standard_user
+2026-04-29 19:13:37 - test_framework - INFO - 输入文本到 #password (密码输入框): ***
+2026-04-29 19:13:37 - test_framework - INFO - 点击元素 #login-button (登录按钮)
+2026-04-29 19:13:37 - test_framework - INFO - 登录操作完成
+2026-04-29 19:13:37 - test_framework - INFO - 步骤4: 登录后URL断言
+2026-04-29 19:13:37 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 19:13:38 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 19:13:42 - test_framework - ERROR - ❌ 测试失败: tests/test_ai_generated.py::test_login_with_ai_assertions
+2026-04-29 19:13:42 - test_framework - ERROR - 错误信息: Page URL expected to be 'https://www.saucedemo.com/inventory.html'
+Actual value: https://www.saucedemo.com/ 
+Call log:
+  - Expect "to_have_url" with timeout 5000ms
+    9 × unexpected value "https://www.saucedemo.com/"
+
+2026-04-29 19:13:42 - test_framework - ERROR - 错误类型: AssertionError
+2026-04-29 19:13:47 - test_framework - INFO - 开始演示AI错误分析工具
+2026-04-29 19:13:47 - test_framework - INFO - 初始化页面对象: LoginPage
+2026-04-29 19:13:47 - test_framework - INFO - 跳转到登录页面
+2026-04-29 19:13:47 - test_framework - INFO - 导航到页面: https://www.saucedemo.com
+2026-04-29 19:13:52 - test_framework - INFO - 浏览器控制台: Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2
+2026-04-29 19:13:52 - test_framework - INFO - 浏览器控制台: Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYthqQBA.woff2
+2026-04-29 19:13:52 - test_framework - INFO - 浏览器控制台: Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/dmmono/v16/aFTR7PB1QTsUX8KYvumzEYOtbQ.woff2
+2026-04-29 19:13:52 - test_framework - INFO - 浏览器控制台: [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+2026-04-29 19:13:54 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 19:13:55 - test_framework - INFO - 页面加载完成: https://www.saucedemo.com/
+2026-04-29 19:13:55 - test_framework - INFO - 故意使用错误的定位器来触发错误
+2026-04-29 19:13:55 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 19:14:04 - test_framework - INFO - 浏览器控制台: Content is cached for offline use.
+2026-04-29 19:14:06 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 19:14:07 - test_framework - INFO - 浏览器控制台: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-04-29 19:14:25 - test_framework - ERROR - 捕获到错误: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#wrong-button-id")
+
+2026-04-29 19:14:25 - test_framework - INFO - 使用AI错误分析工具分析错误
+2026-04-29 19:14:25 - test_framework - INFO - 开始分析错误日志...
+2026-04-29 19:14:25 - test_framework - INFO - 错误分析完成: timeout
+2026-04-29 19:14:25 - test_framework - INFO - ==================================================
+2026-04-29 19:14:25 - test_framework - INFO - 错误分析结果:
+2026-04-29 19:14:25 - test_framework - INFO - 错误类型: timeout
+2026-04-29 19:14:25 - test_framework - INFO - 可能原因: ['元素加载时间过长', '网络连接问题', '页面未完全加载', '元素被动态生成']
+2026-04-29 19:14:25 - test_framework - INFO - 解决方案: ['增加等待时间', '使用显式等待代替固定等待', '检查网络连接', '确认元素在DOM中存在']
+2026-04-29 19:14:25 - test_framework - INFO - ==================================================
+2026-04-29 19:14:25 - test_framework - INFO - 修复代码:
+2026-04-29 19:14:25 - test_framework - INFO - 
+# 解决方案1: 使用显式等待
+page.wait_for_selector("#submit-btn", timeout=10000)
+page.click("#submit-btn")
+
+# 解决方案2: 使用更稳定的定位器
+page.get_by_role("button", name="提交").click()
+
+# 解决方案3: 增加超时时间
+page.click("#submit-btn", timeout=30000)
+
+2026-04-29 19:14:25 - test_framework - INFO - ==================================================
+2026-04-29 19:14:25 - test_framework - INFO - 详细说明:
+2026-04-29 19:14:25 - test_framework - INFO - 超时错误通常是因为元素未在预期时间内出现。建议使用显式等待或更稳定的定位器。
+2026-04-29 19:14:25 - test_framework - INFO - ==================================================
+2026-04-29 19:14:25 - test_framework - INFO - 错误类型: timeout
+2026-04-29 19:14:25 - test_framework - INFO - 可能原因: ['元素加载时间过长', '网络连接问题', '页面未完全加载', '元素被动态生成']
+2026-04-29 19:14:25 - test_framework - INFO - 解决方案: ['增加等待时间', '使用显式等待代替固定等待', '检查网络连接', '确认元素在DOM中存在']
+2026-04-29 19:14:25 - test_framework - INFO - AI错误分析演示完成
+2026-04-29 19:14:25 - test_framework - INFO - ✅ 测试通过: tests/test_ai_generated.py::test_error_handling_with_ai
+2026-04-29 19:14:26 - test_framework - INFO - ============================================================
+2026-04-29 19:14:26 - test_framework - INFO - 测试会话结束
+2026-04-29 19:14:26 - test_framework - INFO - ============================================================

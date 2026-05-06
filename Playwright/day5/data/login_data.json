@@ -1,0 +1,32 @@
+[
+  {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "expected_success": true,
+    "desc": "正常用户登录"
+  },
+  {
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "expected_success": false,
+    "desc": "被锁用户登录"
+  },
+  {
+    "username": "",
+    "password": "secret_sauce",
+    "expected_success": false,
+    "desc": "空用户名"
+  },
+  {
+    "username": "standard_user",
+    "password": "",
+    "expected_success": false,
+    "desc": "空密码"
+  },
+  {
+    "username": "wrong_user",
+    "password": "wrong_pass",
+    "expected_success": false,
+    "desc": "错误凭据"
+  }
+]
